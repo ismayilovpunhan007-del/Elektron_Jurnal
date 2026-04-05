@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Azərbaycan bayrağı */
+.flag-bg {
+    height: 100vh;
+    background: linear-gradient(
+        to bottom,
+        #00B5E2 33%,
+        #EF3340 33%,
+        #EF3340 66%,
+        #509E2F 66%
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* NAVBAR */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.3);
+    color: white;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.lang span {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00416A;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+}
+
+/* DASHBOARD */
+.dashboard-bg {
+    background: linear-gradient(to right, #8360c3, #2ebf91);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* DARK MODE */
+.dark {
+    background: #111;
+    color: white;
+}
+
+.dark .login-box {
+    background: #222;
+    color: white;
+}
+
+/* dashboard UI */
+.top-bar {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.top-bar button {
+    margin-left: 10px;
+}
+
+/* input əlavə */
+.add-box input {
+    margin: 5px;
+}

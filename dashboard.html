@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-bg" onload="checkLogin(); showUser(); loadStudents();">
+
+<!-- YUXARI PANEL -->
+<div class="top-bar">
+    👤 <span id="user"></span>
+    <button onclick="toggleDark()">🌙</button>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<!-- MAIN -->
+<div class="login-box">
+    <h2>Tələbə Paneli</h2>
+
+    <!-- AXTARIŞ -->
+    <input type="text" id="search" placeholder="Axtar..." onkeyup="searchStudent()">
+
+    <!-- TABLE -->
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>Ad</th>
+                <th>Qiymət</th>
+                <th>Əməliyyat</th>
+            </tr>
+        </thead>
+
+        <tbody id="table"></tbody>
+    </table>
+
+    <!-- ƏLAVƏ ET -->
+    <div class="add-box">
+        <input type="text" id="newName" placeholder="Ad">
+        <input type="number" id="newGrade" placeholder="Qiymət">
+        <button onclick="addStudent()">Əlavə et</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
